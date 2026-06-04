@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Mapa Mental - Alexis Bello </title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Segoe UI',Roboto,sans-serif;background:#f0f4fa;padding:20px;}
+.app{max-width:1300px;margin:auto;background:white;border-radius:28px;box-shadow:0 10px 25px rgba(0,0,0,0.1);overflow:hidden;}
+.toolbar{background:#1e2f4f;padding:12px 20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;}
+.toolbar button{background:#ffcd3c;border:none;padding:6px 14px;border-radius:30px;font-weight:bold;cursor:pointer;}
+.mapa{padding:20px;max-height:600px;overflow-y:auto;background:white;}
+.card{background:white;border-left:5px solid;border-radius:20px;padding:10px 16px;margin-bottom:12px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,0.1);}
+.card:hover{background:#f5f7fb;transform:translateX(3px);}
+.level-0{border-left-color:#e67e22;background:#fff6ea;}
+.level-1{border-left-color:#3b82f6;}
+.level-2{border-left-color:#10b981;}
+.level-3{border-left-color:#8b5cf6;}
+.title{font-weight:600;display:flex;justify-content:space-between;}
+.children{margin-left:25px;padding-left:15px;border-left:2px dashed #bbb;margin-top:8px;}
+.collapsed{display:none;}
+.icon{font-size:1.1rem;opacity:0.6;margin-left:10px;}
+footer{background:#eef2f8;text-align:center;padding:10px;font-size:12px;}
+</style>
+</head>
+<body>
+<div class="app">
+    <div class="toolbar">
+        <div style="color:white;font-weight:bold;">🧠 Mapa Mental - Alexis Bello</div>
+        <div>
+            <button id="expandirTodo">🔽 Expandir todo</button>
+            <button id="colapsarTodo">🔼 Colapsar todo</button>
+        </div>
+    </div>
+    <div class="mapa" id="mapa"></div>
+    <footer>Haz clic en las tarjetas para expandir/colapsar | Inicia todo colapsado</footer>
+</div>
+<script>
+    const textoOriginal = "# FUNDAMENTOS FILOSÓFICOS DE LA INVESTIGACIÓN Y SU APORTE A LA TEORÍA EDUCATIVA\n\n## 1. LA REALIDAD COMO PUNTO DE PARTIDA ONTOLÓGICO\n### 1.1. DEFINICIÓN Y NATURALEZA DE LA REALIDAD\n#### 1.1.1. Realidad (del latín realitas, de res, «cosa»): aquello que acontece de manera verdadera o cierta\n##### 1.1.1.1. Lo que existe efectivamente, en oposición a lo perteneciente a la fantasía, la imaginación o la ilusión\n##### 1.1.1.2. Todo aquello que tiene entidad, ya sea corporal o espiritual, natural o artificial, concreta, abstracta o virtual\n#### 1.1.2. La realidad en la filosofía contemporánea\n##### 1.1.2.1. Enfoque trascendental: Realidad como aquello que se presenta o puede presentarse a una conciencia en la experiencia[reference:0]\n##### 1.1.2.2. Enfoque fenomenológico: la realidad se manifiesta a través de los fenómenos, aquello que se muestra a la conciencia\n##### 1.1.2.3. La realidad está compuesta de fenómenos (lo que se muestra) y noúmenos (la «cosa en sí»)[reference:1]\n#### 1.1.3. Tipos de realidad en la fenomenología\n##### 1.1.3.1. Mundo circundante: entorno físico, natural y artificial que rodea al ser humano\n##### 1.1.3.2. Mundo humano: ámbito de encuentro y convivencia con otros seres humanos\n##### 1.1.3.3. Mundo propio: la relación que el humano establece consigo mismo, su autoconocimiento\n\n## 2. PARADIGMA: EL MARCO TEÓRICO QUE GUÍA LA INVESTIGACIÓN\n### 2.1. EL CONCEPTO DE PARADIGMA EN THOMAS KUHN\n#### 2.1.1. Definición: conjunto de prácticas, normas y supuestos compartidos por una comunidad científica[reference:2]\n#### 2.1.2. Función del paradigma en la ciencia\n##### 2.1.2.1. Define los experimentos y caminos de investigación\n##### 2.1.2.2. Sustenta las teorías más generales y guía la producción de conocimiento[reference:3]\n##### 2.1.2.3. Funciona como un modelo o punto de vista que determina lo que se debe observar y escrutar\n### 2.2. PARADIGMAS DE INVESTIGACIÓN EN CIENCIAS SOCIALES Y HUMANAS\n#### 2.2.1. Paradigma cuantitativo (positivista)\n##### 2.2.1.1. Ontología: Realidad social simple, tangible y fragmentable[reference:4]\n##### 2.2.1.2. Epistemología: Conocimiento basado en la medición y la observación empírica\n##### 2.2.1.3. Metodología: Métodos estadísticos, experimentales y deductivos\n#### 2.2.2. Paradigma cualitativo (interpretativo-comprensivo)\n##### 2.2.2.1. Ontología: Realidad compleja, subjetiva y construida socialmente\n##### 2.2.2.2. Epistemología: Conocimiento basado en la comprensión, interpretación y diálogo\n##### 2.2.2.3. Metodología: Métodos hermenéuticos, fenomenológicos y etnográficos\n#### 2.2.3. Paradigma mixto y pragmático\n##### 2.2.3.1. Integra elementos cuantitativos y cualitativos según el problema de investigación\n##### 2.2.3.2. Se enfoca en la utilidad práctica del conocimiento más que en supuestos filosóficos\n\n## 3. ONTOLOGÍA: EL ESTUDIO DEL SER Y LA NATURALEZA DE LA REALIDAD\n### 3.1. DEFINICIÓN Y PROPÓSITO FUNDAMENTAL\n#### 3.1.1. Del griego onto (ser) y logos (discurso, tratado)\n#### 3.1.2. Rama de la metafísica que trata del ser en general y de sus propiedades trascendentales[reference:5]\n#### 3.1.3. Reflexiona sobre los modos esenciales de existencia de las cosas[reference:6]\n### 3.2. PREGUNTAS FUNDAMENTALES DE LA ONTOLOGÍA\n#### 3.2.1. ¿Qué es el ser? ¿Qué significa existir?\n#### 3.2.2. ¿Cuáles son las categorías fundamentales de la realidad?\n#### 3.2.3. ¿Existe una realidad independiente de la conciencia, o es construida?\n### 3.3. ONTOLOGÍA EN LA INVESTIGACIÓN EDUCATIVA\n#### 3.3.1. Define la naturaleza del fenómeno educativo y sus interpretaciones[reference:7]\n#### 3.3.2. Orienta qué aspectos de la realidad educativa son vitales para investigar[reference:8]\n#### 3.3.3. Ontología de la educación: análisis filosófico del ser de la educación[reference:9]\n\n## 4. AXIOLOGÍA: LA FILOSOFÍA DE LOS VALORES\n### 4.1. DEFINICIÓN Y ORIGEN ETIMOLÓGICO\n#### 4.1.1. Del griego axios (valioso) y logos (tratado, conocimiento)[reference:10]\n#### 4.1.2. Rama de la filosofía que estudia la naturaleza de los valores[reference:11]\n#### 4.1.3. También denominada «filosofía de los valores» o «teoría de los valores»\n### 4.2. OBJETO DE ESTUDIO DE LA AXIOLOGÍA\n#### 4.2.1. Clasificación de los valores: éticos (bien/mal), estéticos (belleo/fealdad), sociales (justicia/injusticia)\n#### 4.2.2. Problemas fundamentales: objetividad vs. subjetividad de los valores\n#### 4.2.3. Relación entre valores y juicios de valor\n### 4.3. AXIOLOGÍA EN LA EDUCACIÓN\n#### 4.3.1. Estudio de valores desde un punto de vista pedagógico[reference:12]\n#### 4.3.2. Fundamentación de los fines y propósitos educativos\n#### 4.3.3. Incorpora valores éticos, sociales y estéticos en la formación integral[reference:13]\n\n## 5. EPISTEMOLOGÍA: LA TEORÍA DEL CONOCIMIENTO CIENTÍFICO\n### 5.1. DEFINICIÓN Y ORIGEN\n#### 5.1.1. Del griego episteme (conocimiento cierto, ciencia) y logos (tratado)[reference:14]\n#### 5.1.2. Rama de la filosofía que estudia los fundamentos, métodos y validez del conocimiento científico[reference:15][reference:16]\n#### 5.1.3. Se ocupa de la naturaleza, el origen y la validación del conocimiento[reference:17]\n### 5.2. PREGUNTAS FUNDAMENTALES DE LA EPISTEMOLOGÍA\n#### 5.2.1. ¿Qué es el conocimiento científico y cómo se diferencia de la simple creencia?\n#### 5.2.2. ¿Cuáles son los límites y la fiabilidad de la ciencia?\n#### 5.2.3. ¿Cómo se valida una teoría científica y cómo progresa el conocimiento?\n### 5.3. EPISTEMOLOGÍA EN LA INVESTIGACIÓN\n#### 5.3.1. Establece cómo abordar el conocimiento y qué criterios de validez se adoptan[reference:18]\n#### 5.3.2. Define el enfoque de la investigación según la naturaleza del conocimiento[reference:19]\n#### 5.3.3. Fundamento de la calidad y rigor del trabajo académico\n\n## 6. GNOSEOLOGÍA: LA TEORÍA GENERAL DEL CONOCIMIENTO\n### 6.1. DEFINICIÓN Y DISTINCIÓN CON EPISTEMOLOGÍA\n#### 6.1.1. Del griego gnosis (conocimiento, facultad de conocer) y logos (tratado)[reference:20]\n#### 6.1.2. Rama de la filosofía que estudia el conocimiento humano en general[reference:21]\n#### 6.1.3. Analiza el origen, las características y las limitaciones del conocimiento[reference:22]\n### 6.2. DIFERENCIAS CLAVE ENTRE GNOSEOLOGÍA Y EPISTEMOLOGÍA\n#### 6.2.1. Gnoseología: estudio del conocimiento en general, incluyendo el cotidiano, filosófico y artístico[reference:23]\n#### 6.2.2. Epistemología: se enfoca específicamente en el conocimiento científico y sus fundamentos[reference:24]\n#### 6.2.3. La gnoseología es más amplia y fundamental, mientras que la epistemología es una parte especializada\n### 6.3. GNOSEOLOGÍA EN EL CONTEXTO EDUCATIVO\n#### 6.3.1. Reflexión sobre la naturaleza, el origen y los límites del conocimiento educativo\n#### 6.3.2. Estudio de cómo se construye y transmite el saber en el ámbito pedagógico\n\n## 7. TEOLOGÍA: EL ESTUDIO DE LO DIVINO\n### 7.1. DEFINICIÓN Y ÁMBITO DE ESTUDIO\n#### 7.1.1. Del griego theos (Dios, deidad) y logos (estudio, palabra, razón)[reference:25]\n#### 7.1.2. Disciplina que estudia a Dios y lo divino, fundamentándose en textos sagrados\n#### 7.1.3. En la filosofía: reflexión racional sobre la existencia y atributos de Dios\n### 7.2. RELACIÓN CON LA FILOSOFÍA\n#### 7.2.1. La teología filosófica usa métodos filosóficos para comprender verdades divinas[reference:26]\n#### 7.2.2. En la filosofía medieval, la teología era considerada la «reina de las ciencias»\n#### 7.2.3. La modernidad separó progresivamente la teología del ámbito científico\n### 7.3. TEOLOGÍA Y EDUCACIÓN\n#### 7.3.1. Fundamento de sistemas educativos confesionales\n#### 7.3.2. Estudio de valores trascendentales en la formación ética\n\n## 8. TELEOLOGÍA: LA DOCTRINA DE LOS FINES\n### 8.1. DEFINICIÓN Y PRINCIPIOS FUNDAMENTALES\n#### 8.1.1. Del griego telos (fin, propósito, meta) y logos (tratado)[reference:27]\n#### 8.1.2. Rama de la metafísica que estudia las causas finales[reference:28]\n#### 8.1.3. Explica el universo en términos de sus fines o propósitos[reference:29]\n### 8.2. LA TELEOLOGÍA EN ARISTÓTELES\n#### 8.2.1. Toda cosa tiene una causa final o propósito\n#### 8.2.2. Los cuatro tipos de causas: material, formal, eficiente y final\n#### 8.2.3. El fin último es la perfección y realización plena de cada ser\n### 8.3. TELEOLOGÍA EN LA EDUCACIÓN\n#### 8.3.1. Concepción de la educación como proceso orientado hacia un fin o propósito[reference:30]\n#### 8.3.2. Define las metas, objetivos y propósitos del acto educativo[reference:31]\n#### 8.3.3. Fundamenta la alineación entre currículo, enseñanza y fines educativos[reference:32]\n\n## 9. METODOLOGÍA Y MÉTODO: DIFERENCIAS FUNDAMENTALES\n### 9.1. METODOLOGÍA\n#### 9.1.1. Ciencia del método: estudio y análisis sistemático de los métodos[reference:33]\n#### 9.1.2. Conjunto de decisiones coherentes, generales y abstractas que guían la investigación[reference:34]\n#### 9.1.3. Examina, valora y valida la eficacia de los métodos en diversos campos[reference:35]\n#### 9.1.4. Incluye aspectos como enfoque (cuantitativo/cualitativo/mixto), alcance y diseño[reference:36]\n### 9.2. MÉTODO\n#### 9.2.1. Procedimiento concreto, ordenado y sistemático para alcanzar un fin[reference:37]\n#### 9.2.2. Camino específico que se sigue para producir conocimiento\n#### 9.2.3. Las técnicas e instrumentos de recolección y análisis de datos\n### 9.3. RELACIÓN METODOLOGÍA-MÉTODO\n#### 9.3.1. La metodología es el marco teórico que sustenta el método[reference:38]\n#### 9.3.2. El método es la aplicación práctica de la metodología\n#### 9.3.3. Toda investigación inserta sus métodos en una perspectiva metodológica[reference:39]\n\n## 10. FENOMENOLOGÍA: EL ESTUDIO DE LOS FENÓMENOS\n### 10.1. ORÍGENES Y FUNDAMENTOS\n#### 10.1.1. Fundada por Edmund Husserl a principios del siglo XX\n#### 10.1.2. Lema central: «¡A las cosas mismas!» (Zu den Sachen selbst!)[reference:40]\n#### 10.1.3. Fenómeno: aquello que se muestra a partir de sí mismo, lo que se manifiesta a la conciencia\n#### 10.1.4. El noúmeno (cosa en sí) es incognoscible; solo conocemos fenómenos[reference:41]\n### 10.2. PRINCIPIOS BÁSICOS\n#### 10.2.1. Intencionalidad de la conciencia: la conciencia es siempre conciencia de algo[reference:42]\n#### 10.2.2. Correlación sujeto-objeto: sujeto y objeto se constituyen mutuamente\n#### 10.2.3. La realidad se da en la experiencia vivida, no en abstracciones\n### 10.3. MÉTODO FENOMENOLÓGICO\n#### 10.3.1. Epoché (suspensión del juicio): poner entre paréntesis los presupuestos y prejuicios[reference:43]\n#### 10.3.2. Reducción fenomenológica: retornar a la experiencia pura de la conciencia[reference:44]\n#### 10.3.3. Descripción y no explicación: mostrar cómo se dan los fenómenos, no buscar causas causales\n#### 10.3.4. Intuición de esencias: captar lo invariante y esencial del fenómeno\n### 10.4. FENOMENOLOGÍA EN LA EDUCACIÓN\n#### 10.4.1. Estudio de la experiencia vivida por los actores educativos[reference:45]\n#### 10.4.2. Comprensión de los fenómenos educativos desde la subjetividad[reference:46]\n#### 10.4.3. Base teórica clave de la investigación cualitativa en educación[reference:47]\n\n## 11. INTERRELACIÓN ENTRE PARADIGMA, ONTOLOGÍA, EPISTEMOLOGÍA, AXIOLOGÍA, TELEOLOGÍA Y METODOLOGÍA\n### 11.1. JERARQUÍA Y COHERENCIA EPISTÉMICA\n#### 11.1.1. El paradigma es el marco general que contiene supuestos ontológicos, epistemológicos y axiológicos\n#### 11.1.2. La ontología determina qué aspectos de la realidad son relevantes para investigar\n#### 11.1.3. La epistemología establece cómo se puede conocer válidamente esa realidad\n#### 11.1.4. La axiología define qué valores guían el proceso de investigación[reference:48]\n#### 11.1.5. La teleología orienta la investigación hacia sus fines y propósitos\n#### 11.1.6. La metodología traduce estos supuestos en métodos concretos de actuación\n### 11.2. CONGRUENCIA EPISTÉMICA EN LA INVESTIGACIÓN\n#### 11.2.1. La ontología, epistemología, axiología, teleología y metodología deben ser coherentes entre sí\n#### 11.2.2. La falta de congruencia afecta la validez y calidad de la investigación[reference:49]\n#### 11.2.3. Los trabajos de grado y tesis deben explicitar estos fundamentos[reference:50]\n### 11.3. EJEMPLO APLICADO A LA EDUCACIÓN\n#### 11.3.1. Ontología educativa: la educación como construcción social y diálogo de saberes\n#### 11.3.2. Epistemología educativa: el saber pedagógico como situado, contextual y colectivo\n#### 11.3.3. Axiología educativa: valores de justicia, equidad y formación integral\n#### 11.3.4. Teleología educativa: fines de emancipación, ciudadanía y desarrollo humano\n#### 11.3.5. Metodología: métodos participativos, dialógicos y reflexivos\n\n## 12. TENDENCIAS ACTUALES EN EPISTEMOLOGÍA Y METODOLOGÍA DE LA INVESTIGACIÓN\n### 12.1. PARADIGMA DE LA COMPLEJIDAD (EDGAR MORIN)\n#### 12.1.1. Crítica a la racionalidad dominante y fragmentación del conocimiento\n#### 12.1.2. Necesidad de un pensamiento que integre, contextualice y dialogue entre saberes\n#### 12.1.3. La educación debe ayudar a comprender la complejidad humana[reference:51]\n### 12.2. TRANSDISCIPLINARIEDAD Y DIÁLOGO DE SABERES\n#### 12.2.1. Superación de los enfoques monodisciplinares ante problemas intrincados\n#### 12.2.2. Integración de conocimientos científicos, populares y tradicionales[reference:52]\n#### 12.2.3. Emergencia de una «sociedad-mundo» que requiere diálogo de civilizaciones\n### 12.3. TRANCOMPLEJIDAD EN EDUCACIÓN\n#### 12.3.1. Visión estética y holística que va más allá del conocimiento intelectual[reference:53]\n#### 12.3.2. Propicia el placer de conocer y la integración de dimensiones cognitivas y afectivas[reference:54]\n#### 12.3.3. Invita a una educación no fragmentada por los métodos[reference:55]\n### 12.4. INTELIGENCIA ARTIFICIAL Y NUEVAS METODOLOGÍAS\n#### 12.4.1. La IA como herramienta para el análisis de grandes volúmenes de datos\n#### 12.4.2. Nuevos métodos mixtos que combinan lo cuantitativo y cualitativo\n#### 12.4.3. Desafíos epistemológicos sobre la validez del conocimiento generado por IA\n### 12.5. CORPORALIDAD Y EXPERIENCIA VIVIDA\n#### 12.5.1. Revalorización del cuerpo como dimensión fundamental del conocer[reference:56]\n#### 12.5.2. La corporalidad como conocimiento inmediato y base afectiva implícita[reference:57]\n#### 12.5.3. Incorporación de la dimensión corporal en las metodologías de investigación[reference:58]\n\n## 13. CONCLUSIÓN\n### 13.1. SÍNTESIS DE LAS RELACIONES FUNDAMENTALES\n#### 13.1.1. Los conceptos de realidad, paradigma, ontología, axiología, epistemología, gnoseología, teología, teleología, metodología y método no operan de forma aislada, sino como un sistema articulado\n#### 13.1.2. La congruencia entre estos elementos es condición necesaria para una investigación rigurosa y coherente\n#### 13.1.3. La fenomenología ofrece un método privilegiado para el estudio de la subjetividad y la experiencia en ciencias humanas y educativas\n### 13.2. APORTES A LA TEORÍA EDUCATIVA\n#### 13.2.1. La crisis de la racionalidad moderna exige nuevos paradigmas epistémicos\n#### 13.2.2. El pensamiento complejo, la transdisciplinariedad y la transcomplejidad emergen como horizontes fecundos\n#### 13.2.3. La corporalidad, el diálogo de saberes y el mundo de la vida son dimensiones esenciales para repensar la educación del futuro\n#### 13.2.4. La investigación educativa debe explicitar sus supuestos ontológicos, epistemológicos, axiológicos, teleológicos y metodológicos para garantizar su validez y relevancia social\n\n---\n\n**Nota sobre las fuentes:** Este documento integra los contenidos de los archivos PDF proporcionados (001.pdf y 002.pdf), correspondientes a la ponencia \"Parcelas del Pensamiento\" del Dr. Zaa Méndez y al \"3er Conversatorio de Metodología de la Investigación\" de Alexis Bello, con una investigación complementaria que profundiza y actualiza los conceptos filosóficos clave. Se han incorporado referencias a autores como Husserl, Kant, Aristóteles, Kuhn, Morin y otros, así como tendencias contemporáneas en epistemología y metodología educativa.";
+    function parsear(texto){
+        const lineas=texto.split(/\r?\n/);
+        const nodos=[]; let pila=[]; let id=1;
+        for(let linea of lineas){
+            linea=linea.trim(); if(!linea)continue;
+            let nivel=-1, etiqueta=linea;
+            if(linea.startsWith("# ")){nivel=0; etiqueta=linea.slice(2).trim();}
+            else if(linea.startsWith("## ")){nivel=1; etiqueta=linea.slice(3).trim();}
+            else if(linea.startsWith("### ")){nivel=2; etiqueta=linea.slice(4).trim();}
+            else if(linea.startsWith("#### ")){nivel=3; etiqueta=linea.slice(5).trim();}
+            else if(linea.startsWith("##### ")){nivel=4; etiqueta=linea.slice(6).trim();}
+            else if(linea.startsWith("- ")||linea.startsWith("* ")){nivel=pila.length?pila[pila.length-1].nivel+1:1; etiqueta=linea.slice(2).trim();}
+            else{nivel=pila.length?pila[pila.length-1].nivel+1:1; etiqueta=linea;}
+            while(pila.length&&pila[pila.length-1].nivel>=nivel) pila.pop();
+            const padreId=pila.length?pila[pila.length-1].id:null;
+            const nuevoId=id++;
+            nodos.push({id:nuevoId, etiqueta, nivel, padreId});
+            pila.push({id:nuevoId, nivel});
+        }
+        const hijosMap=new Map(); nodos.forEach(n=>hijosMap.set(n.id,[]));
+        nodos.forEach(n=>{if(n.padreId) hijosMap.get(n.padreId).push(n.id);});
+        const raices=nodos.filter(n=>n.padreId===null);
+        return {nodos, hijosMap, raices};
+    }
+    function renderizar(raices, nodosMap, hijosMap){
+        const contenedor=document.getElementById('mapa');
+        if(!raices.length){contenedor.innerHTML='<div style="padding:20px;">No se encontró jerarquía</div>'; return;}
+        const build=(idNodo)=>{
+            const nodo=nodosMap.get(idNodo); if(!nodo) return null;
+            const hijos=hijosMap.get(idNodo)||[];
+            const card=document.createElement('div');
+            card.className='card level-'+Math.min(nodo.nivel,7);
+            const tituloDiv=document.createElement('div');
+            tituloDiv.className='title';
+            const span=document.createElement('span');
+            span.textContent=nodo.etiqueta;
+            tituloDiv.appendChild(span);
+            let icono=null;
+            if(hijos.length){
+                icono=document.createElement('span');
+                icono.className='icon';
+                icono.textContent='▶';
+                tituloDiv.appendChild(icono);
+            }
+            card.appendChild(tituloDiv);
+            let childDiv=null;
+            if(hijos.length){
+                childDiv=document.createElement('div');
+                childDiv.className='children collapsed';
+                for(let h of hijos){
+                    const sub=build(h);
+                    if(sub) childDiv.appendChild(sub);
+                }
+                card.appendChild(childDiv);
+                card.addEventListener('click',(e)=>{
+                    e.stopPropagation();
+                    if(childDiv.classList.contains('collapsed')){
+                        childDiv.classList.remove('collapsed');
+                        if(icono) icono.textContent='▼';
+                    }else{
+                        childDiv.classList.add('collapsed');
+                        if(icono) icono.textContent='▶';
+                    }
+                });
+            }
+            return card;
+        };
+        const rootDiv=document.createElement('div');
+        for(let r of raices){
+            const rc=build(r.id);
+            if(rc) rootDiv.appendChild(rc);
+        }
+        contenedor.innerHTML=''; contenedor.appendChild(rootDiv);
+    }
+    const {nodos, hijosMap, raices}=parsear(textoOriginal);
+    const nodosMap=new Map(); nodos.forEach(n=>nodosMap.set(n.id,n));
+    renderizar(raices, nodosMap, hijosMap);
+    document.getElementById('expandirTodo').addEventListener('click',()=>{
+        document.querySelectorAll('.children').forEach(c=>c.classList.remove('collapsed'));
+        document.querySelectorAll('.icon').forEach(i=>i.textContent='▼');
+    });
+    document.getElementById('colapsarTodo').addEventListener('click',()=>{
+        document.querySelectorAll('.children').forEach(c=>c.classList.add('collapsed'));
+        document.querySelectorAll('.icon').forEach(i=>i.textContent='▶');
+    });
+</script>
+</body>
+</html>
